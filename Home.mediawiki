@@ -1,0 +1,242 @@
+__NOTITLE__
+<center>
+''<big><big><big>'''Welcome to the Horrible Vyonders Wiki!'''</big></big></big>''
+[[File:bannerofshame.png|300px|center|thumb|Original banner made by [[User:OpenRISC|OpenRISC]]<br>Current banner made by [[User:DuchessTheSponge|DuchessTheSponge]]]]
+</center>
+
+<small>
+<big>
+</big>
+</small>
+
+{| id="mp-topbanner" style="width:100%; background:#f9f9f9; margin:1.2em 0 6px 0; border:1px solid #ddd;"
+| style="width:61%; color:#000;" |
+<!--        "WELCOME TO SITENAME"        -->
+{| style="width:200px; border:none; background:none;"
+| style="width:200px; text-align:center; white-space:nowrap;" |
+<div style="font-size:150%; border:none; margin:0; padding:.1em; color:#000;"></div>
+|}
+{{{!}} style="width:100%;font-size:160%;"
+{{!}}<big>'''[[Special:Statistics|{{NUMBEROFARTICLES}}]]'''</big> <small>[[Special:AllPages|article(s)]]</small>
+{{!}}<big>'''{{NUMBEROFEDITS}}'''</big> <small>edits</small>
+{{!}}<big>'''[[Special:MediaStatistics|{{NUMBEROFFILES}}]]'''</big> <small>files</small>
+{{!}}}
+<!--        PORTAL LIST ON RIGHT-HAND SIDE        -->
+| style="width:5%; font-size:85%; min-width: 130px;" |
+* [[Horrible Vyonders Wiki:About|About This Wiki]]
+
+| style="width:10%; font-size:85%; min-width: 130px;" |
+* 
+| style="width:10%; font-size:85%; min-width: 130px;" |
+* 
+|}
+<!--        FORMATTING       -->
+{| id="mp-upper" style="width: 100%; margin:4px 0 0 0; background:none; border-spacing: 0px;"
+<!--        ABOUT THE SITE      -->
+| class="MainPageBG" style="width:55%; border:1px solid #cef2e0; background:#f5fffa; vertical-align:top; color:#000;" |
+{| id="mp-left" style="width:100%; vertical-align:top; background:#f5fffa;"
+
+|-
+| style="color:#000;" | <div id="mp-tfa" style="padding:2px 5px">
+<tabber>
+Welcome=
+'''Vyond''' (pronounced as "beyond"; formerly known as '''GoAnimate''' (2013-2018) and '''Go!Animate''' before 2013) is used for drag-n-drop animation which is similar in fashion to PowerPoint. Vyond is a place that allows you to create "high quality animation", even though these guys keep creating low quality stuff like grounded videos and punishment day videos. This wiki will cover almost every bad Vyonder and their works out there. (If the site wasn't renamed, this would've been named "Horrible GoAnimators Wiki")
+For the good version visit [https://marvelousvyonders.miraheze.org/wiki/Main_Page Marvelous Vyonders Wiki] and for the reverse version, visit [https://reversehorriblevyonders.miraheze.org/wiki/Main_Page Reverse Horrible Vyonders Wiki].
+<gallery>
+SidChangMiguel.jpg|[[Sid Chang / Miguel loud (Random YT Account)|Read an article about a user who keeps bashing opinions on The Casagrandes and refuses to admit his wrong doings.]]
+StPatrickJacob.jpg|[[Jacob Stout The Smash Champion|Read an article about a user who's a huge Wonder Park fanboy and has the habit to lash anyone's thoughts on it and claims to hate rip-offs yet one of his avatars is a redrawn version of Lincoln Loud from The Loud House.]]
+VittoriotheVyonder.jpg|[[VittorioTheVyonder2003|Read an article about a user who started the shitty Caillou X Gina (CaiGina) ship and denied that he was a troll feeder.]]
+Cyanhighquality.jpg|[[CyanAnimate|Read an article about a person who did tons of bad things around the Vyond community like lashing opinions on Gacha Life and claimed he died from coronavirus as a joke.]]
+SonicTheWerehogFTW_OishiKawaiiFTL.jpg|[[StarNico Vega The Glitter Force And Total Drama Fan|Read an article about an immature user who gave tons of users like PuyoGamer a toxic hatedom and being a toxic fangirl of the Daters as well as faking her apology too many times.]]
+Darwin.jpg|[[AA ElSexyDarwin5677SiAnaNo69 Returns|Read an article about a Vyonder who denies that he makes sockpuppet account and doesn't know what criticism means.]]
+LordMaroon08.jpg|[[MaroonTheVideoMaker2008|Read an article about a Vyonder who cyberbullies a lot of people on YouTube and Vlare and has an extreme hate-boner over this wiki.]]
+Marlon.jpg|[[Roblox OtakuBoy3000|Read an article about a user who was infamous for cyberbullying Aaron and unfairly block Kyle once all because he called him out for not letting go of the past.]]
+Laporte 124 SMBMinecraft&BATIMFTW FortniteFTL.jpeg|[[Laporte 124 The Minecraft, Mario And Bendy Guy|Read an article about a toxic Fortnite hater who gave the Fortnite Hatedom a bad reputation.]]
+Unnamed.jpg|[[HHPAYMLAATRTheOwlHouseRSMMHOPH&Sonic Fan 2006|Read an article about a user who's a SonicBlur23 wannabe (even though SonicBlur23 redeemed himself) and make SonicBlur23 look like he's back to his immature-self as well as changing his profile picture too many times.]]
+AA ElSexyLoser5677SiCandelaJasminNo69 AMLBT GDMT .jpg|[[St. LoserBoy 2007|Read an article about a user who's impatient of learning his mistakes by using weak information on the redeeming qualities option just to surpass his "Why He's Horrible" reasons which was successful for a while.]]
+</gallery>
+|-|Rules and Guidelines=
+
+=== Rules ===
+#The purpose of this wiki is to inform and criticize Vyonders so by any means, do not harass, bully, threaten, or attack any Vyonders on this wiki.
+#Do not make personal drama pages or pages about Vyonders that you dislike but are well received.
+#Any Vyonders that are not well received are accepted here except for the ones that are already on Atrocious Youtubers Wiki.
+#Add at least some external links, references, and citations to your page, if you don't then there's a chance it might be deleted because lack of proof.
+#Do not revert any of the edits that is made by a admins made unless you are given permission to do so.
+#Do not tell any of the Vyonders of this wiki that we made a page out of them because this is considered snitching and it will encourage them to vandalize their own page.
+#No first-person writing since it will make the article look unprofessional.
+#No doxxing of any kind whatsoever (Like for example adding their real name and their address).
+#Please do NOT insert any childish or overused praises like "HOW IS ___ WORSE THAN KILLING 6 MILLION JEWS?" or "Let that sink in..."
+#Do not use any terms that are not true or inaccurate in most scenario's like "He revealed his ___ which can attract pedophiles" or "Impersonating can get you into jail!"
+#Do not use the term "baby show" as it contradicts the purpose of this wiki to talk about bad Vyonders and instead makes us look like such. Instead, use "preschool shows" as a synonym.
+#You will always be able to argue about your block on your own talk page unless what you did was unforgivable.
+#Remember that Vyonders having a bad fanbase/hatebase '''<u>does not determine the quality of the user itself.</u>''' In other words, adding this: "(Vyonder) has a bad fanbase/hatebase" is not counted as a reason.
+#Do not make pages, response threads or blog posts about any rants towards this wiki as it makes us look like we can't handle criticism or hate.
+#Do not add the fact people have annoying voices as a bad quality, everyone has different voices so it's like we're mocking users over their voices.
+#"He/she may not be a bad person in real life" is not a redeeming quality.
+==If you break any of those rules:==
+*1st time = Just a simple warning.
+*2nd time = 1-week block.
+*3rd time = 1-month block.
+*4th time = 1-year block.
+*5th time = Kicked out.
+<br>
+
+|-|
+Forbidden Pages=
+#'''PrinceDarkStar06''' - Overhated.
+#'''UTTP users''' - Troll feeding (except fake UTTP users)
+#'''Anyone already on Marvelous Vyonders Wiki''' - No need to explain.
+#'''Anything related to Miraheze wikis (the only exception being [[Alejandro Rants S2 22: Awful Movies Miraheze Wiki]])''' - Making us look egotistical, as for the Horrible Vyonders Wiki, that will make us look like we can't handle hate and criticism.
+#'''Any grounded/ungrounded videos out of Jeffy (SML)''' - SuperMarioLogan is a touchy subject to discuss in general. Plus, it could cause massive flame wars and edit wars.
+#'''Warren Cook''' - Same as princedarkstar06.
+#'''Memy9909/MemyComedian''' - Same as princedarkstar06.
+#'''Amazingtoludada300''' - Not immature.
+#'''samster5677''' - Puts effort into his videos.
+#'''RareYellowWUUTBee/RareYellowBee''' - Same as samster5677.
+#'''Anderson channels''' - Pointless pages, and those channels were all created by James Parker.
+#'''Kingtoons''' - Same as samster5677.
+#'''NathanWin7587/NathanTheDARKALIEN''' - Same as samster5677, though his videos have more effort than him. Also, he has improved a lot after the situation with TBPG Studios, so making a page on him is pointless.
+#'''TBPG Studios/ThatBluePandaGuy/Panimated''' - Same as samster5677, but like NathanWin7587, his videos have more effort than him.
+#'''Canadian Scout''' - Same as samster5677, though he doesn't upload grounded videos or any generic Vyond video, already on [https://marvelousvyonders.miraheze.org/wiki/Canadian_Scout Marvelous Vyonders Wiki].
+#'''Tbone Animate''' - Same as samster5677.
+#'''GoTest334''' - Same as samster5677 and Canadian Scout, and he is already on Marvelous Vyonders Wiki.
+#'''Juju O''' - Dead horse, controversial reasoning.
+#'''Strawberry Nicholas''' - Same as Juju O.
+#'''Inez Thomas''' - Same as samster5677 and princedarkstar06.
+#'''StefieB''' - Same as samster5677, Canadian Scout & Juju O.
+#'''Cayby J''' - Same as samster5677, Canadian Scout and princedarkstar06.
+#'''SuperstarShea1986 Productions - We get that he caused drama as {{AtrociousY|L Ryan (Liam The New Yorker)|L Ryan/Liam The New Yorker}}, but he had already improved, so making a page on him is pointless.
+#'''CowAnim8s''' - Biased reasons. Plus, his videos are satire, and he's pretty much the same as samster5677.
+#'''PaperLuigi99''' - Same as samster5677 and CowAnim8s, and he is already on Marvelous Vyonders Wiki.
+#Issac Anderson Animations/IT-Saac Studios - Same as samster5677 and CowAnim8s.
+#'''TheFunEditor4''' - Same as samster5677.
+#'''TimCamaro2000''' - Attacking a dead horse.
+#'''Jeff 171''' - Same as TimCamaro2000.
+#'''Nerry Marin''' - Same as Jeff 171 and TimCamaro2000.
+#'''Kevin Fan-animations''' - Same as samster5677 and Canadian Scout.
+#'''KingRay''' - Same as samster5677 and Canadian Scout.
+#'''MimeFan''' - Same as samster5677 and Canadian Scout.
+#'''HyperMan53''' - No longer attacking the Atrocious YouTubers Wiki, and does not act immature.
+#'''SophistiquéeDoll/BabyDollAnimate/BabyDollie''' - Same as samster5677 and CowAnim8s, and despite her avatar appearing as a baby, she does not act immature.
+#'''Aymegg the Demon Egg''' - Same as Amazingtoludada300.
+#'''UltimateMakerDude30''' - Same as Amazingtoludada300
+#'''NotSmirks/TheOmgwtfProductions''' - Same as samster5677, also like CowAnim8s his videos are satire.
+#'''Blueheart 2K5''' - Same as Amazingtoludada300 and princedarkstar06.
+#'''YoshiRocks111''' - Same reason as samster5677 and Amazingtoludada300, soon will be on Amazing YouTubers Wiki
+#'''SlappySquirrelFanatic2001''' - Same reason as Amazingtoludada300 and samster5677
+#'''RobotRoshawn''' - Same reason as Amazingtoludada300
+#'''Kenny Animate''' - Same as samster5677 and CowAnim8s.
+#'''Riley The Ed Edd N Eddy Guy''' - Encourages a-logging if we make a page about him.
+#'''potatoeanimate''' - Same as amazingtoludada300.
+#'''Cuphead El Goanimator''' - Same as the UTTP users.
+#'''ernestomoises65 KKTK SBSPT PST // SBSP Fan 2009''' - His behavior isn't that bad than how it used to be, also already on Marvelous Vyonders Wiki.
+#'''SpongeClips ScenePants''' - Making a page about him would cause a-logging, plus his behavior isn't that bad than how it used to be.
+#'''Any of AA_ElSexyDarwin5677SiAnaNo69__ Returns's sockpuppet accounts (like LufaémAnimations 洞窟 or AnaTheVyonder10 Returns)''' - Pointless pages, also will be mentioned in the [[AA_ElSexyDarwin5677SiAnaNo69__ Returns]] page also now gonna be on [https://funshitposting.xyz/ Fun Shitposting Wiki] as of 6/12/2020.
+#'''Lufaém sin Acento''' - Not a bad YouTuber, also he's already bullied enough by AA_ElSexyDarwin5677SiAnaNo69__ Returns.
+#'''DualCabbage 2005''' - Same as Amazingtoludada300
+#'''JTD&T&JF / We Don’t Need Fanny The Minecraft Girl''' - Same as Amazingtoludada300
+#'''James Parker''' - Deadhorse, also the original page was a hate page.
+#'''MikeyBoy2007 [MLBT] GDMT EKT ADUTTP KVKFLBFT SBSPT''' - Same as Kyle // SpongeBob, Loud House & HHPAY Productions.
+#'''Any of Michael The Vyond Guy's rant videos''' - Pointless pages, also likely clogged up the wiki.
+#'''Joke accounts''' - Makes us look like we can't take jokes.
+#'''TheSimpsons&MegamanFan2005''' - Same as Amazingtoludada300
+#'''Puyo Gamer2243''' - Same as Amazingtoludada300 and the original one (which is a blog post) was a biased hate page.
+#'''GalacticCandle2005''' - Same as Amazingtoludada300, also the Vyond community already made him delete his old channel.
+#'''MichTop [GD] GDMT // GD Is Cool 2005''' - Same as Amazingtoludada300, also his content were sometimes entertainment to watch.
+#'''XboxAddict2k7''' - Same as Amazingtoludada300
+#'''Leon The GoAnimate Guy'''  - Same as Phineas&Ferb,JohnnyTest&RBUKFTW WG&PAWPatrolFTL.
+#'''liz genie''' - Same reason as Amazingtoludada300, and her content is sometimes entertaining.
+#'''ThePCGamer''' - He's already improved so making a page out of him is pointless.
+#'''DatCoolRedstoneGuy Est. 2004''' - Same as Amazingtoludada300.
+#'''BossFan15 // Block13&BossFTW RBUK&44CatsFTL''' - Troll feeding.
+#'''Nooblol 363 UTTP THTDC''' - Same as BossFan15 // Block13&BossFTW RBUK&44CatsFTL.
+#'''Jt The Z Wolf Boy Est 2002''' - Same as Amazingtoludada300.
+#'''Any fake Vyond websites''' - Will be at Rotten Websites Wiki.
+#'''The Vyond Community (in general)''' - Already on Toxic Fandoms & Hatedoms Wiki.
+#'''BabiesYESAdultsNO''' - Troll feeding. Plus, that channel is a literal joke account.
+#'''AA_ElSexySpongeBob5677CyanAnimateNo69__ Returns''' - Joke account.
+#'''UnleashedPuffball''' - He already redeemed himself, so keeping his page is pointless as of right now.
+#'''Aeon Prince Joshua UTTP KKTK ATHT CPT AVGCP DBT PJT''' - Same as PrinceDarkStar06
+#'''HaniPlayz YT''' - Possibly same as PrinceDarkStar06.
+#'''SuperMarioLoganFTWAhmadStudioFTL AUTTP ATHDTC''' - Same as TimCamaro2000
+|-|
+Contact=
+If you have any questions, ask our staff. Admins listed from Bureaucrats to Administrators.
+* [[User:Rainstorm1650|Rainstorm1650 (owner)]]
+* [[User:OpenRISC|OpenRISC]]
+----
+* [[User:Hookuai|Hookuai]]
+* [[User:DuchessTheSponge|DuchessTheSponge]]
+* [[User:FireBarrier101|FireBarrier101]]
+* [[User:ThePCGamer|ThePCGamer]]
+
+Note: admins are allowed to treat anyone how they want (like making fun of them for vandalizing or making bad pages etc.)
+</tabber>
+
+<div style="border: 1px solid #a30; background: lightgoldenrodyellow; padding: 0.5em 1em 0.5em 1em; font-weight: bold; text-align: center; margin-bottom: 0.5em;">'''Polls'''</div>
+<div style="height:450px;width:600px;border:1px solid #ccc;overflow:auto;">
+<p style="width:500%;">
+<div style="display:none;">#List</div>
+<poll>
+AnaAnimate10 is a sockpuppet by AA_ElSexyDarwin5677SiAnaNo69__ Returns
+True
+True
+</poll>
+<poll>
+What ROBLOX game do you want DuchessSponge5000 to play next on Vlare?
+Piggy
+Adopt Me (again)
+MeepCity
+An obby
+Epic Minigames
+The Spongebob Elevator (again)
+Natural Disaster Survival (again)
+A tycoon
+Survive a Plane Crash
+Obbies
+Zombie Attack
+</poll>
+<poll>
+What do you prefer?
+Windows 10
+Windows 7
+Windows XP
+</poll>
+
+</p>
+</div>
+
+<div style="border: 1px solid #a30; background: lightgoldenrodyellow; padding: 0.5em 1em 0.5em 1em; font-weight: bold; text-align: center; margin-bottom: 0.5em;">'''Recent Changes'''</div>
+{{Special:RecentChanges/5}}
+
+|}
+| style="border:1px solid transparent;" |
+| class="MainPageBG" style="width:45%; border:1px solid #cedff2; background:#f5faff; vertical-align:top;"|
+
+<div style="border: 1px solid #15a; background: lightgoldenrodyellow; padding: 0.5em 1em 0.5em 1em; font-weight: bold; text-align: center; margin-bottom: 0.5em;">'''Featured Articles'''</div>
+*[[Sid Chang / Miguel loud (Random YT Account)]]
+*[[Jacob Stout The Smash Champion]]
+*[[VittorioTheVyonder2003]]
+*[[CyanAnimate]]
+*[[StarNico Vega The Glitter Force And Total Drama Fan]]
+*[[AA ElSexyDarwin5677SiAnaNo69 Returns]]
+*[[MaroonTheVideoMaker2008]]
+*[[Roblox OtakuBoy3000]]
+*[[Laporte 124 The Minecraft, Mario And Bendy Guy]]
+*[[HHPAYMLAATRTheOwlHouseRSMMHOPH&Sonic Fan 2006]]
+*[[St. LoserBoy 2007]]
+<div style="border: 1px solid #15a; background: lightgoldenrodyellow; padding: 0.5em 1em 0.5em 1em; font-weight: bold; text-align: center; margin-bottom: 0.5em;">'''Other Wikis We Recommend'''</div>
+*[https://atrociousyoutubers.miraheze.org/wiki/Atrocious_YouTubers_Wiki Atrocious YouTubers Wiki]
+*[http://funshitposting.xyz/ Fun Shitposting Wiki] 
+*[https://en.nocyclopedia.tk/wiki/index.php Nocyclopedia]
+*[https://goodsoftware.miraheze.org/ Good Software Wiki]
+*[https://freevandalism.miraheze.org/ Free Vandalism Wiki]
+*[https://atrociousvlareusers.miraheze.org/ Atrocious Vlare Users Wiki]
+*[https://batman.miraheze.org/ Batmanpedia]
+*[https://goanimatev3.miraheze.org/ GoAnimate V3 (Miraheze)]
+*[https://awfulinternetusers.miraheze.org/ Awful Internet Users]
+<div style="border: 1px solid #15a; background: lightgoldenrodyellow; padding: 0.5em 1em 0.5em 1em; font-weight: bold; text-align: center; margin-bottom: 0.5em;">'''Our Discord'''</div>
+<big><big>WARNING: DO NOT ASK US TO ADD ANYBODY ON THE WIKI HERE, MAKE THEM YOURSELF.</big></big>
+{{#widget:Discord|id = 709441949207232562|theme = dark}}
+[[Category:Browse]]
